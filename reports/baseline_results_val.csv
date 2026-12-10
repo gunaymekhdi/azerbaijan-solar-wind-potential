@@ -1,0 +1,7 @@
+target,model,MAE,RMSE,R2
+solar,persistence,0.876,1.244,0.644
+solar,seasonal,0.928,1.181,0.679
+solar,linear,0.788,1.037,0.752
+wind,persistence,1.466,2.027,0.104
+wind,seasonal,1.442,1.932,0.186
+wind,linear,1.267,1.698,0.371
