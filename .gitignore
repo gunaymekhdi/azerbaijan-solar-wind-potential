@@ -13,6 +13,9 @@ __pycache__/
 # Secrets
 .env
 
-# Raw data is re-downloadable, keep it out of Git
-data/raw/*
-!data/raw/.gitkeep
+# Data and models can be regenerated, keep them out of Git.
+# The .gitkeep files keep the empty folders in the repo.
+data/raw/*.csv
+data/processed/*.csv
+data/processed/*.parquet
+models/*.joblib

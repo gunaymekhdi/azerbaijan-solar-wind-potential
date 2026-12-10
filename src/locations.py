@@ -1,7 +1,6 @@
 LOCATIONS = {
     "Absheron": (40.40, 49.87),
     "Sumgait": (40.59, 49.67),
-    "Gobustan": (40.53, 48.93),
     "Alat": (39.95, 49.40),
     "Shirvan": (39.93, 48.92),
     "Shamakhi": (40.63, 48.64),
