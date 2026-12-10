@@ -1,0 +1,11 @@
+target,model,MAE,RMSE,R2,skill_vs_persistence
+solar,persistence,0.876,1.244,0.644,0.0
+solar,seasonal,0.928,1.181,0.679,0.051
+solar,linear,0.788,1.037,0.752,0.166
+solar,random_forest,0.794,1.054,0.744,0.153
+solar,xgboost,0.779,1.034,0.754,0.169
+wind,persistence,1.466,2.027,0.104,0.0
+wind,seasonal,1.442,1.932,0.186,0.047
+wind,linear,1.267,1.698,0.371,0.162
+wind,random_forest,1.252,1.689,0.377,0.167
+wind,xgboost,1.251,1.686,0.38,0.168
