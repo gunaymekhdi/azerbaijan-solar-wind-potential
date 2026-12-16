@@ -50,3 +50,11 @@ def split_by_time(feats):
 
 def feature_columns(feats):
     return [c for c in feats.columns if c not in NON_FEATURES]
+
+
+
+def add_national_features(feats):
+    feats = feats.copy()
+    for col in ("ALLSKY_SFC_SW_DWN", "WS50M", "PS_diff1"):
+        feats[f"{col}_nat_mean"] = feats.groupby("date")[col].transform("mean")
+    return feats
