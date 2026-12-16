@@ -1,0 +1,5 @@
+target,features,n_features,MAE,RMSE,R2,skill_vs_persistence
+solar,base,24,0.779,1.034,0.754,0.169
+solar,with_national,27,0.771,1.029,0.756,0.172
+wind,base,24,1.251,1.686,0.38,0.168
+wind,with_national,27,1.239,1.67,0.392,0.176
