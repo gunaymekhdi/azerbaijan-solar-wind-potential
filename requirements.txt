@@ -24,3 +24,6 @@ streamlit-folium>=0.22
 # Notebooks
 jupyter>=1.0
 ipykernel>=6.29
+
+# Deep learning comparison (notebook 09)
+torch>=2.2
