@@ -24,8 +24,8 @@ src/         reusable code (download, clean, features, energy, clustering, evalu
 notebooks/   step-by-step analysis (01 NASA test ... 08 tuning)
 app/         Streamlit demo
 reports/     result tables, figures, SHAP plots, interactive map
-models/      saved XGBoost models (not committed, see below)
-data/        raw and processed data (not committed, see below)
+models/      saved XGBoost models (2 final models committed for the app)
+data/        raw data (not committed) and processed CSVs (app files committed)
 ```
 
 ## Methods
