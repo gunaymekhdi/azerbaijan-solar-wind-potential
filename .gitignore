@@ -13,9 +13,13 @@ __pycache__/
 # Secrets
 .env
 
-# Data and models can be regenerated, keep them out of Git.
-# The .gitkeep files keep the empty folders in the repo.
+# Processed data and the two models are committed so the Streamlit Cloud app can run.
 data/raw/*.csv
-data/processed/*.csv
 data/processed/*.parquet
+data/processed/*.csv
+!data/processed/all_locations.csv
+!data/processed/region_summary.csv
+!data/processed/region_clusters.csv
 models/*.joblib
+!models/xgb_solar.joblib
+!models/xgb_wind.joblib
