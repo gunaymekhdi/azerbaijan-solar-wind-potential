@@ -2,6 +2,8 @@
 
 Open NASA POWER data is used to estimate how much solar and wind energy different regions of Azerbaijan could produce, to group regions into climate profiles, and to forecast next-day solar radiation and wind speed with machine learning, compared honestly against simple baselines.
 
+**Live demo:** https://az-solar-wind.streamlit.app
+
 ## Main findings
 
 - **Solar and wind favour different regions.** Nakhchivan has the best solar capacity factor (about 15.4%), while Absheron has the best wind capacity factor (about 25%). The best solar region is among the worst for wind.
@@ -78,6 +80,8 @@ The model mostly uses the season, today's value and recent averages, which is ph
 
 A Streamlit app lets you pick a region and see its energy potential, climate cluster and the 2024 next-day forecast against reality and the persistence baseline.
 
+The app is deployed on Streamlit Community Cloud: https://az-solar-wind.streamlit.app (it may take ~30 seconds to wake up after a period of inactivity).
+
 ![App screenshot](reports/figures/app_screenshot.png)
 
 ## How to run
@@ -94,7 +98,7 @@ python -m src.clean         # cleaning, writes data/processed/all_locations.csv
 python -m streamlit run app/streamlit_app.py
 ```
 
-Data and trained models are not committed to Git because they can be regenerated from the steps above.
+Raw data is not committed. The processed CSVs and the two XGBoost models are committed so the online app can run; they can also be regenerated from the steps above.
 
 ## Limitations
 
